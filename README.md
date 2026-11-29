@@ -62,6 +62,8 @@ cinemáticas cargan y se ven bien.
   dibujo corría, qué ranuras leía y cuándo cambiaron.
 - **Grabar y reproducir un cuadro** para estudiarlo pase por pase
   ([docs/replay.md](docs/replay.md)).
+- **Mando de PS5 directo**: DualSense y DualSense Edge por USB o Bluetooth,
+  con vibración, sin Steam Input ni DS4Windows.
 - La barra de la ventana dice **Chilenos**.
 
 ### En prueba (apagados)
@@ -97,8 +99,15 @@ scripts\play.ps1 -Exe <ruta del ejecutable de tu copia> -RayTracing
 - `target\diag\victory.exe warm --used` compila antes las pipelines que ya
   usaste, para que no haya tirones tras cambiar de controlador o de versión.
 
-Teclado y ratón al estilo GTA V: `F2` o `` ` `` activa la cámara con el ratón,
-`Esc` o `P` la suelta.
+### Controles
+
+- **Mando de Xbox** (o cualquiera que Windows vea como XInput): enchufar y jugar.
+- **Mando de PS5** (DualSense o DualSense Edge): se lee directo por USB o
+  Bluetooth, con vibración, y toma los puestos que dejan libres los mandos de
+  Xbox. Si ya usas Steam Input o DS4Windows, lánzalo con
+  `-More @{VICTORY_DUALSENSE='0'}` para que no aparezca dos veces.
+- **Teclado y ratón** al estilo GTA V: `F2` o `` ` `` activa la cámara con el
+  ratón, `Esc` o `P` la suelta.
 
 Cada interruptor `VICTORY_...` está explicado en un comentario donde se lee.
 
